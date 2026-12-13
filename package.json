@@ -1,0 +1,9 @@
+{
+  "name": "skill-evolver",
+  "version": "0.1.0",
+  "description": "Self-improving, versioned Claude Code skills: a monthly analyzer learns from your feedback, every change is a reviewable, undoable git commit.",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test/run-tests.js" }
+}
